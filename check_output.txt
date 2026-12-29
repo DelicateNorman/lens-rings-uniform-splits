@@ -1,0 +1,10 @@
+Ring identities, normal coefficients and coupling variation passed
+Second-order coefficient at infinity passed
+Exceptional branch and polynomial test passed, 5 mutations rejected
+p=1 multiplier and derivative determinant passed, 3 mutations rejected
+18 independent cubic-order tests passed, dropped terms rejected
+96 exact resultant checks with 21 poles and 15 positive correction orders
+228 omitted local terms rejected
+Linear, quadratic and neutral cubic coefficients passed
+Displaced graph and both boundary residues passed, 3 mutations rejected
+Simple and triple fiber counts passed
